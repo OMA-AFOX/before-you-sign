@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!-- The page can't send what you paste anywhere: the browser blocks it -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Before You Sign</title>
+    <meta name="description" content="Paste a crypto transaction and read what it would let someone do, in plain English." />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <a class="home" href="../">← Experiments</a>
+      <h1>Before you sign</h1>
+      <p class="lead">Your wallet is asking you to approve something. Paste the data here and I’ll tell you what it would let someone do.</p>
+      <label for="data">Transaction data or signature request</label>
+      <textarea id="data" rows="5" spellcheck="false" autocomplete="off" placeholder="0x095ea7b3…"></textarea>
+      <div class="try"><span>Or try one:</span><div id="examples"></div></div>
+      <section id="result" aria-live="polite"></section>
+      <section class="limits">
+        <h2>What this can’t tell you</h2>
+        <ul>
+          <li>Whether the website or address is honest. It only reads what the request says it does.</li>
+          <li>Whether the contract keeps its word. A scam contract can use a familiar name for something else.</li>
+          <li>Which token is involved. Check that in your wallet.</li>
+        </ul>
+        <p>It’s an experiment and not security advice. If you’re unsure, don’t sign. Never paste a private key or recovery phrase here or anywhere else.</p>
+        <details><summary>Where do I find the data?</summary><p>Most wallets show it on the approval screen, under “Data”, “Hex” or “View details”. For signature requests, copy the whole message, from the first curly bracket to the last.</p></details>
+      </section>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

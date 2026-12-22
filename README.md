@@ -2,7 +2,7 @@
 
 Paste a crypto transaction and see what it would let someone do, in plain English.
 
-**Try it:** https://oma-afox.github.io/arthur-fox-consulting/experiments/before-you-sign/
+**Try it:** https://afox.im/experiments/before-you-sign/
 
 ## How it works
 
